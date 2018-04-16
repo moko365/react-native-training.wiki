@@ -10,4 +10,5 @@
 $ git clone https://github.com/mcnamee/react-native-starter-kit
 $ cd react-native-starter-kit
 $ npm i
+$ exp start
 ```
