@@ -107,3 +107,7 @@ export default class App extends React.Component {
   }
 }
 ```
+
+# Examples
+
+* https://snack.expo.io/rkXm8WN2f
