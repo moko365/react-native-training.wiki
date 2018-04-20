@@ -12,3 +12,9 @@
 * &lt;ListView />, &lt;FlatList />
 * https://github.com/jemise111/react-native-swipe-list-view
 * [&lt;RefreshControl />](https://facebook.github.io/react-native/docs/refreshcontrol.html)
+
+# Lab 3
+
+* Expo Camera
+* https://github.com/reactjs/redux
+* https://github.com/aksonov/react-native-router-flux
