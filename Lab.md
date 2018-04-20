@@ -9,6 +9,6 @@
 
 * https://www.npmjs.com/package/react-native-svg-charts
 * https://github.com/flowchain/react-websocket-flux
-* <ListView />, <FlatList />
+* &lt;ListView />, &lt;FlatList />
 * https://github.com/jemise111/react-native-swipe-list-view
-* <RefreshControl />
+* [&lt;RefreshControl />](https://facebook.github.io/react-native/docs/refreshcontrol.html)
