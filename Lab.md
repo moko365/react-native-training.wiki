@@ -1,3 +1,5 @@
+Please refer to [moko365/react-native-starter-kit](https://github.com/moko365/react-native-starter-kit)
+
 # Lab 1
 
 * Flux pattern basics
