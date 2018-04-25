@@ -20,3 +20,11 @@ Please refer to [moko365/react-native-starter-kit](https://github.com/moko365/re
 * Expo Camera
 * https://github.com/reactjs/redux
 * https://github.com/aksonov/react-native-router-flux
+
+## Docs
+
+* https://github.com/reactjs/react-redux/tree/master/docs
+* https://redux.js.org/basics/reducers
+* https://hulufei.gitbooks.io/react-tutorial/content/flux-evolution.html
+* https://noootown.gitbooks.io/deeperience-react-native-boilerplate/content/Redux/Container%20vs%20Component.html
+* http://taobaofed.org/blog/2016/08/18/react-redux-connect/
