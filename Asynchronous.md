@@ -5,7 +5,7 @@
 * Promise
 * await / async (ES2016)
 
-#
+# Sample: Promise
 
 ```
 'use strict';
