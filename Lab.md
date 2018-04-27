@@ -24,7 +24,7 @@ Please refer to [moko365/react-native-starter-kit](https://github.com/moko365/re
 
 # Lab 4
 
-* Flex ([1],[2],[3]), Flexbox
+* Flex ([1],[2],[3]), [Flexbox](https://facebook.github.io/react-native/docs/flexbox.html)
 
 ## Docs
 
