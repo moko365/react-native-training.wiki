@@ -24,7 +24,7 @@ Please refer to [moko365/react-native-starter-kit](https://github.com/moko365/re
 
 # Lab 4
 
-* Flex [1][2]
+* Flex [1],[2]
 
 ## Docs
 
