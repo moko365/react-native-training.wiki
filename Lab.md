@@ -20,6 +20,11 @@ Please refer to [moko365/react-native-starter-kit](https://github.com/moko365/re
 * Expo Camera
 * https://github.com/reactjs/redux
 * https://github.com/aksonov/react-native-router-flux
+* Redux + WebSocket Client
+
+# Lab 4
+
+* Flex [1][2]
 
 ## Docs
 
@@ -28,3 +33,6 @@ Please refer to [moko365/react-native-starter-kit](https://github.com/moko365/re
 * https://hulufei.gitbooks.io/react-tutorial/content/flux-evolution.html
 * https://noootown.gitbooks.io/deeperience-react-native-boilerplate/content/Redux/Container%20vs%20Component.html
 * http://taobaofed.org/blog/2016/08/18/react-redux-connect/
+
+[1]: https://www.w3schools.com/cssref/css3_pr_flex.asp
+[2]: https://blog.reactnativecoach.com/understanding-flex-in-react-native-b34dfb4b16d1
