@@ -24,7 +24,7 @@ Please refer to [moko365/react-native-starter-kit](https://github.com/moko365/re
 
 # Lab 4
 
-* Flex [1],[2]
+* Flex ([1],[2],[3])
 
 ## Docs
 
@@ -36,3 +36,4 @@ Please refer to [moko365/react-native-starter-kit](https://github.com/moko365/re
 
 [1]: https://www.w3schools.com/cssref/css3_pr_flex.asp
 [2]: https://blog.reactnativecoach.com/understanding-flex-in-react-native-b34dfb4b16d1
+[3]: https://wcc723.github.io/css/2017/07/21/css-flex/
